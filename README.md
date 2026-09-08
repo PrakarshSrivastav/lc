@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
 ## Sorting
 |  |
@@ -19,4 +21,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
+## Math
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
