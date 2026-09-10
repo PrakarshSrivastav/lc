@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/PrakarshSrivastav/lc/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/PrakarshSrivastav/lc/tree/master/0074-search-a-2d-matrix) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
@@ -45,5 +46,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/PrakarshSrivastav/lc/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/PrakarshSrivastav/lc/tree/master/0074-search-a-2d-matrix) |
+## Hash Table
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/PrakarshSrivastav/lc/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
