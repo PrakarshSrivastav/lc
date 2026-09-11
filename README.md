@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/PrakarshSrivastav/lc/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Two Pointers
 |  |
 | ------- |
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/PrakarshSrivastav/lc/tree/master/0036-valid-sudoku) |
+## Geometry
+|  |
+| ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/PrakarshSrivastav/lc/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 <!---LeetCode Topics End-->
