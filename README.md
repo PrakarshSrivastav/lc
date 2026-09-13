@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/PrakarshSrivastav/lc/tree/master/0074-search-a-2d-matrix) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PrakarshSrivastav/lc/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 ## Stack
 |  |
 | ------- |
