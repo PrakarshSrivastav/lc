@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/PrakarshSrivastav/lc/tree/master/0680-valid-palindrome-ii) |
+| [3110-score-of-a-string](https://github.com/PrakarshSrivastav/lc/tree/master/3110-score-of-a-string) |
 ## Greedy
 |  |
 | ------- |
