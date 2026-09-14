@@ -33,10 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/PrakarshSrivastav/lc/tree/master/0680-valid-palindrome-ii) |
 ## String
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/PrakarshSrivastav/lc/tree/master/0680-valid-palindrome-ii) |
 ## Greedy
 |  |
@@ -60,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/PrakarshSrivastav/lc/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
