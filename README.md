@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PrakarshSrivastav/lc/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [2678-number-of-senior-citizens](https://github.com/PrakarshSrivastav/lc/tree/master/2678-number-of-senior-citizens) |
 ## Stack
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/PrakarshSrivastav/lc/tree/master/0680-valid-palindrome-ii) |
+| [2678-number-of-senior-citizens](https://github.com/PrakarshSrivastav/lc/tree/master/2678-number-of-senior-citizens) |
 | [3110-score-of-a-string](https://github.com/PrakarshSrivastav/lc/tree/master/3110-score-of-a-string) |
 ## Greedy
 |  |
