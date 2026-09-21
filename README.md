@@ -36,11 +36,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/PrakarshSrivastav/lc/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/PrakarshSrivastav/lc/tree/master/0680-valid-palindrome-ii) |
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/PrakarshSrivastav/lc/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/PrakarshSrivastav/lc/tree/master/0680-valid-palindrome-ii) |
 | [2678-number-of-senior-citizens](https://github.com/PrakarshSrivastav/lc/tree/master/2678-number-of-senior-citizens) |
