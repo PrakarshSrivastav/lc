@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0485-max-consecutive-ones](https://github.com/PrakarshSrivastav/lc/tree/master/0485-max-consecutive-ones) |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
+| [0881-boats-to-save-people](https://github.com/PrakarshSrivastav/lc/tree/master/0881-boats-to-save-people) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PrakarshSrivastav/lc/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2678-number-of-senior-citizens](https://github.com/PrakarshSrivastav/lc/tree/master/2678-number-of-senior-citizens) |
 ## Stack
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
+| [0881-boats-to-save-people](https://github.com/PrakarshSrivastav/lc/tree/master/0881-boats-to-save-people) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/PrakarshSrivastav/lc/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/PrakarshSrivastav/lc/tree/master/0680-valid-palindrome-ii) |
+| [0881-boats-to-save-people](https://github.com/PrakarshSrivastav/lc/tree/master/0881-boats-to-save-people) |
 ## String
 |  |
 | ------- |
@@ -51,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/PrakarshSrivastav/lc/tree/master/0680-valid-palindrome-ii) |
+| [0881-boats-to-save-people](https://github.com/PrakarshSrivastav/lc/tree/master/0881-boats-to-save-people) |
 ## Binary Search
 |  |
 | ------- |
@@ -74,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/PrakarshSrivastav/lc/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/PrakarshSrivastav/lc/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
