@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/PrakarshSrivastav/lc/tree/master/0155-min-stack) |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
 ## Sorting
 |  |
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/PrakarshSrivastav/lc/tree/master/0881-boats-to-save-people) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/PrakarshSrivastav/lc/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
