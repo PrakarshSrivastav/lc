@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/PrakarshSrivastav/lc/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/PrakarshSrivastav/lc/tree/master/0036-valid-sudoku) |
+| [0053-maximum-subarray](https://github.com/PrakarshSrivastav/lc/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/PrakarshSrivastav/lc/tree/master/0074-search-a-2d-matrix) |
 | [0118-pascals-triangle](https://github.com/PrakarshSrivastav/lc/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/PrakarshSrivastav/lc/tree/master/0053-maximum-subarray) |
 | [0097-interleaving-string](https://github.com/PrakarshSrivastav/lc/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/PrakarshSrivastav/lc/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/PrakarshSrivastav/lc/tree/master/0392-is-subsequence) |
@@ -92,4 +94,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/PrakarshSrivastav/lc/tree/master/0155-min-stack) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/PrakarshSrivastav/lc/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
