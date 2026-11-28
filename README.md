@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/PrakarshSrivastav/lc/tree/master/0485-max-consecutive-ones) |
 | [0853-car-fleet](https://github.com/PrakarshSrivastav/lc/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/PrakarshSrivastav/lc/tree/master/0881-boats-to-save-people) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/PrakarshSrivastav/lc/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PrakarshSrivastav/lc/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2678-number-of-senior-citizens](https://github.com/PrakarshSrivastav/lc/tree/master/2678-number-of-senior-citizens) |
 ## Stack
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrakarshSrivastav/lc/tree/master/0150-evaluate-reverse-polish-notation) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/PrakarshSrivastav/lc/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/PrakarshSrivastav/lc/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Two Pointers
 |  |
