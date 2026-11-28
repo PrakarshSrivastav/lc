@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/PrakarshSrivastav/lc/tree/master/0881-boats-to-save-people) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/PrakarshSrivastav/lc/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/PrakarshSrivastav/lc/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1672-richest-customer-wealth](https://github.com/PrakarshSrivastav/lc/tree/master/1672-richest-customer-wealth) |
 | [2678-number-of-senior-citizens](https://github.com/PrakarshSrivastav/lc/tree/master/2678-number-of-senior-citizens) |
 ## Stack
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/PrakarshSrivastav/lc/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/PrakarshSrivastav/lc/tree/master/0074-search-a-2d-matrix) |
+| [1672-richest-customer-wealth](https://github.com/PrakarshSrivastav/lc/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
