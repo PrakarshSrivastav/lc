@@ -1,29 +1,26 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-        int[] ans={-1,-1};
-        int start=binSearch(nums, target,true);
-        int end=binSearch(nums, target,false);
-
-
-        ans[0]=start;
-        ans[1]=end;
-        return ans;
+        int[] arr={-1,-1};
+        int x= binSearch(nums, target, true);
+        int y= binSearch(nums, target, false);
+        arr[0]=x;
+        arr[1]=y;
+        return arr;    
     }
-
-
-    public int binSearch(int[] nums, int target, boolean firstIndex){
+    public int binSearch(int[] arr, int target, boolean firsty){
         int ans=-1;
         int l=0;
-        int r=nums.length-1;
+        int r=arr.length-1;
+
         while(l<=r){
             int mid=l+(r-l)/2;
-            if(target>nums[mid]){
+            if(target>arr[mid]){
                 l=mid+1;
-            }else if(target<nums[mid]){
+            }else if(target<arr[mid]){
                 r=mid-1;
             }else{
                 ans=mid;
-                if(firstIndex){
+                if(firsty){
                     r=mid-1;
                 }else{
                     l=mid+1;
